@@ -1,0 +1,8 @@
+# Godot 4
+.godot/
+*.tmp
+
+# Hasil export (dibagikan terpisah, bukan di repo)
+*.exe
+*.pck
+*.zip
